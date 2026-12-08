@@ -1,6 +1,11 @@
 # Bedside Respiratory Physiology
-[Launch Live App](https://adilk83.github.io/ICU_RESP_PHYS/
+
+[![Launch Live App](https://img.shields.io/badge/Launch_Live_App-Open_Simulator-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://adilk83.github.io/ICU_RESP_PHYS/)
+
+> **[Click here to launch Bedside Respiratory Physiology directly in your browser](https://adilk83.github.io/ICU_RESP_PHYS/)** — *No installation required.*
+
 An interactive, single-file bedside respiratory mechanics, gas exchange, and mechanical ventilation simulator designed for critical care clinicians, fellows, and educators.
+
 
 Built as a zero-dependency standalone web application, it integrates real-time physiological modeling, ventilator waveform simulation, and lung-protective bedside decision support.
 
